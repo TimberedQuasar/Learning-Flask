@@ -1,4 +1,4 @@
-{% extends "base.html"%}
+{% extends "base.html" %}
 
 {% block content %}
 <h1>Hello, {{user.username}}!</h1>
@@ -6,4 +6,5 @@
 <div>
     <p>{{post.author.username}} says: <b>{{post.body}}</b></p>
 </div>
+{% endfor %}
 {% endblock %}
